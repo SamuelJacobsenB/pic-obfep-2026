@@ -1,33 +1,66 @@
 *,
 *::before,
 *::after {
-  font-family: "Roboto", sans-serif;
-  color: var(--text-primary);
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
-input,
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
 button,
-textarea,
+input,
 select {
   font: inherit;
-  color: inherit;
 }
 
 button {
-  cursor: pointer;
-  background: none;
-  border: none;
-}
-
-ul,
-ol {
-  list-style: none;
-}
-
-a {
-  text-decoration: none;
   color: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgb(244 165 135 / 55%);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+::selection {
+  color: var(--white);
+  background: var(--red);
 }

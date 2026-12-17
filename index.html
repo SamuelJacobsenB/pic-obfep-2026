@@ -1,27 +1,24 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PIC OBFEP - 2026</title>
-    <link rel="stylesheet" href="./assets/styles/main.css" />
+    <meta
+      name="description"
+      content="Ajuste os materiais do ensaio de condução e acompanhe o fluxo de calor."
+    />
+    <meta name="theme-color" content="#b21f24" />
+    <title>Condução de calor - PIC OBFEP</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="stylesheet" href="./assets/styles/reset.css" />
     <link rel="stylesheet" href="./assets/styles/variables.css" />
+    <link rel="stylesheet" href="./assets/styles/shell.css" />
+    <link rel="stylesheet" href="./assets/styles/experiment.css" />
+    <link rel="stylesheet" href="./assets/styles/simulation.css" />
+    <link rel="stylesheet" href="./assets/styles/responsive.css" />
   </head>
   <body>
-    <app-header></app-header>
-
-    <div class="layout">
-      <app-sidebar></app-sidebar>
-      <main class="content">
-        <material-card id="material" class="section-reference"></material-card>
-        <dilatation-type-card
-          id="dilation-type"
-          class="section-reference"
-        ></dilatation-type-card>
-      </main>
-    </div>
-
+    <heat-lab-app></heat-lab-app>
     <script type="module" src="./src/main.js"></script>
   </body>
 </html>

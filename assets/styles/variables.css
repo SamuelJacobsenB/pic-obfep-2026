@@ -1,33 +1,18 @@
 :root {
-  --primary-blue: #0d47a1;
-  --primary-blue-light: #1565c0;
-
-  --accent-orange: #ff9800;
-  --success-green: #4caf50;
-  --purple-card: #5e35b1;
-  --cyan-card: #0097a7;
-
-  --background-main: #f5f7fa;
-  --background-card: #ffffff;
-  --background-footer: #0b2e68;
-
-  --text-primary: #1e293b;
-  --text-secondary: #475569;
-  --text-light: #ffffff;
-  --text-muted: #94a3b8;
-
-  --border-color: #dce3ec;
-  --shadow-soft: rgba(15, 23, 42, 0.08);
-
-  --card-blue: #1976d2;
-  --card-orange: #fb8c00;
-  --card-green: #43a047;
-  --card-purple: #673ab7;
-  --card-cyan: #00acc1;
-
-  --button-primary: #ff9800;
-  --button-primary-hover: #f57c00;
-
-  --button-secondary: #1565c0;
-  --button-secondary-hover: #0d47a1;
+  color-scheme: light;
+  --ink: #242424;
+  --muted: #706666;
+  --paper: #fdf9f7;
+  --white: #fff;
+  --line: #e8dcd8;
+  --dark-red: #a00000;
+  --red: #c12828;
+  --red-orange: #d83028;
+  --peach-pale: #f8d9cf;
+  --deep-red: #7d1d20;
+  --salmon: #f4a587;
+  --charcoal: #242424;
+  --shadow: 0 16px 44px rgb(70 25 25 / 7%);
+  --radius-lg: 18px;
+  --focus-ring: 0 0 0 3px rgb(244 165 135 / 32%);
 }

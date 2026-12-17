@@ -1,7 +1,10 @@
-import "./components/index.js";
+import "./components/ExperimentSetup.js";
+import "./components/ExperimentSummary.js";
+import "./components/HeatLabApp.js";
+import "./components/SimulationControls.js";
+import "./components/SimulationReadout.js";
+import "./components/SimulationVisual.js";
 
-import { initSectionScroll } from "./observers/section-scroll.js";
+import { HeatLabApp } from "./components/HeatLabApp.js";
 
-document.addEventListener("DOMContentLoaded", () => {
-  initSectionScroll();
-});
+customElements.define("heat-lab-app", HeatLabApp);
