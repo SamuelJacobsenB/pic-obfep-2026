@@ -12,7 +12,7 @@ A proposta busca aproximar os conhecimentos teóricos da Física de aplicações
 
 A aplicação desenvolvida durante o projeto está disponível publicamente na web e pode ser acessada diretamente pelo navegador.
 
-**Acessar a aplicação:** [Condução do Calor em Materiais da Construção Civil]("URL ficará aqui após gerá-la no GitHub")
+**Acessar a aplicação:** [Condução do Calor em Materiais da Construção Civil](https://samueljacobsenb.github.io/pic-obfep-2026/)
 
 ## 3. Fundamentação e contextualização
 
